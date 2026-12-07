@@ -1,0 +1,13 @@
+{
+  "source_image": "recoverit_sample.img",
+  "source_size_bytes": 16384,
+  "started_utc": "2026-12-07T20:03:44.842145+00:00",
+  "finished_utc": "2026-12-07T20:03:44.846580+00:00",
+  "file_types": [
+    "jpg",
+    "pdf"
+  ],
+  "sha256_before": "1b0e96e3c53eadaba1c10d9e3c211e03d99412fb4bf829578c3117b6ddc7ab85",
+  "sha256_after": "1b0e96e3c53eadaba1c10d9e3c211e03d99412fb4bf829578c3117b6ddc7ab85",
+  "hashes_match": true
+}

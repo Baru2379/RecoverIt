@@ -1,0 +1,4 @@
+offset,type,status,size_bytes,filename,sha256
+512,jpg,recovered,1522,recovered_00000200.jpg,8d9804008211eb7757ba44686bde39e7106ac638f2c5456dd3f24c208091a5dd
+4096,pdf,recovered,590,recovered_00001000.pdf,bdb4e326c46fbb1400bdaec43f63ce0b26fc7020554fd21e7ecb23deb3e36caa
+12288,jpg,missing_footer,,,
