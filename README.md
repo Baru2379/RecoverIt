@@ -8,6 +8,11 @@ RecoverIt is a Python disk forensics project that searches small raw disk images
 ## Team
 - Bharathkumar S — MSDFR005
 - Viraj
+- Darshan kumar j,
+- Amith p
+- Siddaram reddy
+- Yashwanth
+- Rahul
 
 Course: M.Sc. Digital Forensics and Information Security  
 Project topic: Group 11 — Disk Forensics
